@@ -1,10 +1,18 @@
 [
   {
     "task": "Pay Toll",
+    "done": true
+  },
+  {
+    "task": "Closet door",
     "done": false
   },
   {
-    "task": "Pay back $500",
-    "done": true
+    "task": "Taxes",
+    "done": false
+  },
+  {
+    "task": "Fence",
+    "done": false
   }
 ]
